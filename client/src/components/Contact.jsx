@@ -6,11 +6,9 @@ import {
   FaPhoneAlt,
   FaMapMarkerAlt,
   FaPaperPlane,
-  FaGithub,
-  FaLinkedin,
-  FaBehance,
-  FaDribbble,
+  FaFacebook,
   FaInstagram,
+  FaGithub,
   FaArrowUp,
   FaQrcode,
 } from 'react-icons/fa';
@@ -261,14 +259,12 @@ export default function Contact() {
             &copy; {new Date().getFullYear()} RJ Valenzuela. Crafted with MERN stack &amp; Aqua Neon Glassmorphism.
           </p>
 
-          {/* Social Icons (GitHub, LinkedIn, Behance, Dribbble, Instagram) */}
+          {/* Social Icons (Facebook, Instagram, GitHub) */}
           <div className="flex items-center gap-2">
             {[
-              { icon: <FaGithub />, href: 'https://github.com', label: 'GitHub' },
-              { icon: <FaLinkedin />, href: 'https://linkedin.com', label: 'LinkedIn' },
-              { icon: <FaBehance />, href: 'https://behance.net', label: 'Behance' },
-              { icon: <FaDribbble />, href: 'https://dribbble.com', label: 'Dribbble' },
-              { icon: <FaInstagram />, href: 'https://instagram.com', label: 'Instagram' },
+              { icon: <FaFacebook />, href: 'https://web.facebook.com/ronald.james.valenzuela.0105', label: 'Facebook' },
+              { icon: <FaInstagram />, href: 'https://www.instagram.com/rjamessss0?lqvp=MTM0NWFpemQyNzJxNA%3D%3D', label: 'Instagram' },
+              { icon: <FaGithub />, href: 'https://github.com/rjvalenzuela2005-ui', label: 'GitHub' },
             ].map((social) => (
               <a
                 key={social.label}
