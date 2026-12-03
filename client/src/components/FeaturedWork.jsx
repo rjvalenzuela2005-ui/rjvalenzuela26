@@ -26,7 +26,7 @@ const FALLBACK_PROJECTS = [
     description: 'Personal developer & designer portfolio website with custom neon glassmorphism effects, dynamic REST API synchronization, and contact inquiry storage.',
     techStack: ['MongoDB', 'Express', 'React', 'Node.js', 'Tailwind CSS'],
     image: '/port2.png',
-    liveUrl: 'https://example.com', githubUrl: 'https://github.com',
+    liveUrl: 'rjvalenzuela26.vercel.app',
   },
   {
     _id: '4', title: 'Integrative Programming Project', category: 'Agency Website', featured: false,
