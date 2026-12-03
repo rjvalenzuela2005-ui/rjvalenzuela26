@@ -17,22 +17,22 @@ const FALLBACK_PROJECTS = [
   {
     _id: '2', title: 'First Portfolio Project', category: 'Portfolio', featured: true,
     description: 'High-conversion product landing page featuring dark neon glassmorphism aesthetics, interactive feature comparisons, and Stripe payment checkout.',
-    techStack: ['HTML', 'CSS',],
-    image: 'firstport.png',
+    techStack: ['HTML', 'CSS'],
+    image: '/firstport.png',
     liveUrl: 'https://rjvalenzuela.github.io',
   },
   {
     _id: '3', title: 'Portfolio Website', category: 'Personal Brand', featured: true,
     description: 'Personal developer & designer portfolio website with custom neon glassmorphism effects, dynamic REST API synchronization, and contact inquiry storage.',
     techStack: ['MongoDB', 'Express', 'React', 'Node.js', 'Tailwind CSS'],
-    image: 'port2.png',
+    image: '/port2.png',
     liveUrl: 'https://example.com', githubUrl: 'https://github.com',
   },
   {
     _id: '4', title: 'Integrative Programming Project', category: 'Agency Website', featured: false,
     description: 'Futuristic digital creative agency showcase featuring smooth page transitions, web canvas shader effects, and high-performance design.',
-    techStack: ['Figma', 'HTML', 'CSS', 'JavaScript',],
-    image: 'figmaproj.png',
+    techStack: ['Figma', 'HTML', 'CSS', 'JavaScript'],
+    image: '/figmaproj.png',
     liveUrl: 'https://www.figma.com/proto/R1CwVtY1v9KAgqddDJEM7j/Main-Prototype?node-id=1-3&starting-point-node-id=1%3A3',
   }
 ];
